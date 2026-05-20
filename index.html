@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para minha insuportável</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 50px;
+        }
+
+        .caixa{
+            background: rgb(13, 57, 97);
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            margin: auto;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        button{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: rgb(31, 139, 211);
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover{
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="caixa">
+    <h1>você sabia que é muito importante para mim?</h1>
+    <p>Você melhora os meus dias</p>
+
+    <button onclick="mostrarMensagem('Vou sempre estar aqui por você! Eu te amo muito!')">
+        Clique aqui
+    </button>
+</div>
+
+<script>
+function mostrarMensagem(mensagem){
+    alert(mensagem);
+}
+</script>
+
+</body>
+</html>
